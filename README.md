@@ -24,6 +24,7 @@ The main purpose is to record my own thoughts. They may or may not contain anyth
 - [Tate Cohomology](representation-theory/Tate%20Cohomology.pdf)
 - [Stratification for finite groupoids](representation-theory/STRATIFICATION%20FOR%20FINITE%20GROUPOIDS.pdf)
 - [Rigidity and the Multiplicity of the Unit](representation-theory/Rigidity%20and%20the%20Multiplicity%20of%20the%20Unit.pdf)
+- [Character estimates for irrational principal W-algebras](representation-theory/Character%20estimates%20for%20irrational%20principal%20W-algebras.pdf)
 
 ## License
 
