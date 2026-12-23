@@ -4,8 +4,6 @@ A collection of short mathematical notes arising from my reading, research, and 
 
 Some are expository, while others contain original observations, proofs, or examples. Some grew out of mathematical correspondence and have been revised for public circulation. Others may eventually form part of more substantial works.
 
-These notes are intended to be independently readable and citable. No particular claim of novelty or significance is implied unless explicitly stated.
-
 Comments and corrections are always welcome.
 
 ## [Algebraic geometry](algebraic-geometry/)
