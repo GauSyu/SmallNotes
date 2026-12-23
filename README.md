@@ -1,9 +1,12 @@
 # Small Notes
 
-A collection of my small expository notes on mathematics.\
-The main purpose is to record my own thoughts. They may or may not contain anything significant or new[^1].
+A collection of short mathematical notes arising from my reading, research, and discussions with colleagues.
 
-[^1]: Hence, some communication notes will be collected here with necessarily modified. 
+Some are expository, while others contain original observations, proofs, or examples. Some grew out of mathematical correspondence and have been revised for public circulation. Others may eventually form part of more substantial works.
+
+These notes are intended to be independently readable and citable. No particular claim of novelty or significance is implied unless explicitly stated.
+
+Comments and corrections are always welcome.
 
 ## [Algebraic geometry](algebraic-geometry/)
 
