@@ -1,7 +1,9 @@
 # Small Notes
 
 A collection of my small expository notes on mathematics.\
-The main purpose is to record my own thoughts. They may or may not contain anything significant or new.
+The main purpose is to record my own thoughts. They may or may not contain anything significant or new[^1].
+
+[^1]: Hence, some communication notes will be collected here with necessarily modified. 
 
 ## [Algebraic geometry](algebraic-geometry/)
 
